@@ -1,0 +1,114 @@
+:root { --bg:#0b0d10; --ink:#e7e9ee; --muted:#9aa3b2; --brand:#7cc5ff; }
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+.container{max-width:1024px;margin:0 auto;padding:1rem}
+.navbar{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:1rem;border-bottom:1px solid #222}
+.navbar .brand{font-weight:700;color:var(--brand);text-decoration:none}
+.navbar nav a{margin-right:.5rem;color:var(--ink);text-decoration:none}
+.navbar nav a.active{color:var(--brand);text-decoration:underline}
+.cartWidget{color:var(--ink);text-decoration:none;border:1px solid #222;padding:.35rem .5rem;border-radius:.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.card{background:#121418;border:1px solid #1c2026;border-radius:.75rem;overflow:hidden;display:flex;flex-direction:column}
+.card .media{position:relative}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.badge-out{position:absolute;top:.5rem;left:.5rem;background:#ff7c7c;color:#000;padding:.2rem .4rem;border-radius:.4rem;font-size:.8rem}
+.card-body{padding:.75rem;display:flex;flex-direction:column;gap:.35rem}
+.btn{display:inline-block;background:var(--brand);color:#000;padding:.5rem .75rem;border-radius:.5rem;text-decoration:none;border:0;cursor:pointer}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.detail img{width:100%;border:1px solid #1c2026;border-radius:.75rem}
+.price{font-weight:700}
+.out{color:#ff7c7c}
+.ok{color:#7cff9e}
+.stock{font-size:.9rem;color:var(--muted)}
+.counter{display:flex;align-items:center;gap:.5rem}
+.counter button{padding:.25rem .5rem}
+.cart-list{list-style:none;padding:0;margin:0}
+.cart-row{display:grid;grid-template-columns:80px 1fr auto;align-items:center;gap:.75rem;padding:.5rem;border-bottom:1px solid #1c2026}
+.cart-row img{width:80px;height:60px;object-fit:cover;border-radius:.5rem}
+.cart-footer{display:flex;gap:1rem;align-items:center;justify-content:flex-end;margin-top:1rem}
+.form{display:grid;gap:.5rem;max-width:420px}
+.err{color:#ff7c7c}
+.hero{padding:1.25rem 1rem 1.5rem;border:1px solid rgba(124,197,255,.2);border-radius:.75rem;background:linear-gradient(180deg, rgba(124,197,255,.08), transparent);margin-bottom:1rem}
+.muted{ color:var(--muted); }
+@media (max-width:720px){.detail{grid-template-columns:1fr}}
+
+/* --- Neon Arcade Background --- */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-2;
+  background:
+    radial-gradient(60vw 60vw at 20% -10%, rgba(124,197,255,.25), transparent 60%),
+    radial-gradient(50vw 50vw at 120% 20%, rgba(255,124,252,.18), transparent 60%),
+    radial-gradient(40vw 40vw at 50% 120%, rgba(124,255,158,.12), transparent 60%),
+    linear-gradient(135deg, #0b0d10 0%, #0f1220 60%, #0b0d10 100%);
+  filter: saturate(1.1);
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1;
+  background:
+    linear-gradient(rgba(124,197,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124,197,255,.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(70% 70% at 50% 50%, #000 60%, transparent 100%);
+  pointer-events:none;
+}
+.navbar, .card, .detail img, .cart-row, .cartWidget{
+  backdrop-filter: blur(4px);
+  background-color: rgba(18,20,24,.65);
+  border-color: rgba(124,197,255,.2);
+}
+.btn{
+  box-shadow: 0 0 0 0 rgba(124,197,255,.7);
+  transition: transform .05s ease, box-shadow .3s ease;
+}
+.btn:hover{ transform: translateY(-1px); box-shadow: 0 8px 24px rgba(124,197,255,.2); }
+.card-body {
+  padding: .75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* fuerza que el botón quede abajo */
+  flex-grow: 1;
+}
+
+.card-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+}
+
+.btn-detail {
+  margin-top: auto;
+  text-align: center;
+}
+.card-body{
+  padding:.75rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;   /* botón siempre abajo */
+  flex-grow:1;
+}
+
+/* Contenido superior (título, precio, stock) */
+.card-info{
+  display:flex;
+  flex-direction:column;
+  gap:.35rem;
+}
+
+/* Título con 2 líneas máximas y alto fijo para alinear todo */
+.card-title{
+  margin:0;
+  line-height:1.25;                /* coherente con el min-height debajo */
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;            /* clampa a 2 líneas */
+  overflow:hidden;
+  min-height: calc(1.25em * 2);    /* reserva espacio de 2 líneas */
+}
+
+/* Precio y stock sin márgenes extra para alinear */
+.card-price,
+.card-stock{
+  margin:0;
+}
+.btn-detail{ margin-top:auto; text-align:center; }
+

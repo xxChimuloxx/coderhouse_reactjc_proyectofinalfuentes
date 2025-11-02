@@ -1,0 +1,137 @@
+[
+  {
+    "id": "9AiA0lZvegnGgIGCIqP5",
+    "thumbnail": "https://picsum.photos/seed/nova/600/400",
+    "description": "4K HDR, 1TB SSD, Wi-Fi 6E.",
+    "price": 499999,
+    "title": "Consola Nova X",
+    "category": "consolas",
+    "stock": 7
+  },
+  {
+    "id": "AXVZm7HaEH1e1saDj1OR",
+    "category": "accesorios",
+    "price": 59999,
+    "stock": 20,
+    "description": "Ergonómico, Bluetooth, vibración háptica.",
+    "thumbnail": "https://picsum.photos/seed/gamepad/600/400",
+    "title": "Gamepad Pro Inalámbrico"
+  },
+  {
+    "id": "E0PLlCZkbhhUAOZDPXie",
+    "title": "Headset 7.1",
+    "price": 69999,
+    "category": "accesorios",
+    "stock": 9,
+    "description": "Audio espacial y micrófono con cancelación.",
+    "thumbnail": "https://picsum.photos/seed/headset/600/400"
+  },
+  {
+    "id": "ISSDwCS3ytZIkDIpahhI",
+    "thumbnail": "https://picsum.photos/seed/cart/600/400",
+    "description": "ROM original con caja y manual réplica.",
+    "title": "Cartucho Coleccionista",
+    "category": "retro",
+    "price": 27999,
+    "stock": 25
+  },
+  {
+    "id": "LMNxRDWEvhJplNscIHUo",
+    "stock": 12,
+    "title": "Headset 7.1",
+    "description": "Audio espacial y mic con cancelación.",
+    "thumbnail": "https://picsum.photos/seed/headset/600/400",
+    "category": "accesorios",
+    "price": 69999
+  },
+  {
+    "id": "Na1Yt473VJIyGgXoTun8",
+    "thumbnail": "https://picsum.photos/seed/collect1/600/400",
+    "description": "PVC, edición limitada.",
+    "category": "coleccionables",
+    "title": "Figura Héroe Retro 12cm",
+    "price": 25999,
+    "stock": 40
+  },
+  {
+    "id": "Qs6VUt5w8onWHY8x84sv",
+    "title": "Poster Neo-Arcadia A2",
+    "stock": 50,
+    "price": 14999,
+    "thumbnail": "https://picsum.photos/seed/poster/600/400",
+    "description": "Arte impresión premium satinado.",
+    "category": "coleccionables"
+  },
+  {
+    "id": "VgxAXur6M4jcFJNZRbju",
+    "stock": 18,
+    "category": "juegos",
+    "description": "Arcade de carreras con multijugador.",
+    "thumbnail": "https://picsum.photos/seed/racing/600/400",
+    "title": "Velocidad Total 9",
+    "price": 29999
+  },
+  {
+    "id": "VoP8jRUGmPdveaPssnvb",
+    "thumbnail": "https://picsum.photos/seed/tactics/600/400",
+    "title": "Tácticas de Medianoche",
+    "category": "juegos",
+    "description": "Estrategia por turnos con progresión RPG.",
+    "price": 31999,
+    "stock": 15
+  },
+  {
+    "id": "a9ITdpnWJqsw6NIoIIui",
+    "price": 189999,
+    "thumbnail": "https://picsum.photos/seed/mini16/600/400",
+    "category": "retro",
+    "stock": 9,
+    "title": "Consola Mini 16-bit",
+    "description": "30 juegos clásicos preinstalados."
+  },
+  {
+    "id": "g3fZBaHXCx1lsZcioG27",
+    "stock": 10,
+    "thumbnail": "https://picsum.photos/seed/pixelone/600/400",
+    "description": "1440p, SSD 512GB, mando háptico.",
+    "title": "Consola Pixel One S",
+    "category": "consolas",
+    "price": 379999
+  },
+  {
+    "id": "htpFNuefGhAjiQVFw1bS",
+    "description": "Dock magnético con corte automático.",
+    "thumbnail": "https://picsum.photos/seed/charger/600/400",
+    "title": "Base de Carga Doble",
+    "stock": 30,
+    "category": "accesorios",
+    "price": 23999
+  },
+  {
+    "id": "igYE7lToMpgjxxMjktck",
+    "stock": 20,
+    "thumbnail": "https://picsum.photos/seed/epic/600/400",
+    "price": 34999,
+    "description": "Mundo abierto y campaña cooperativa.",
+    "category": "juegos",
+    "title": "Aventura Épica"
+  },
+  {
+    "id": "jtJWhZjvUQKlPBxLLnXV",
+    "price": 499999,
+    "category": "consolas",
+    "title": "Consola Nova X",
+    "stock": 5,
+    "description": "4K HDR, 1TB SSD, Wi‑Fi 6E.",
+    "thumbnail": "https://picsum.photos/seed/nova/600/400"
+  },
+  {
+    "id": "zdJFc4vdXxzFX5jYx9AN",
+    "price": 34999,
+    "description": "Mundo abierto y campaña cooperativa.",
+    "thumbnail": "https://picsum.photos/seed/epic/600/400",
+    "stock": 25,
+    "title": "Aventura Épica",
+    "category": "juegos"
+  }
+]
